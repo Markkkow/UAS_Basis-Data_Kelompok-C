@@ -1,7 +1,5 @@
 # UAS Basis Data Kelompok C: CFD Surabaya
 
-Aplikasi web pendaftaran tenant dan UMKM pada **Car Free Day (CFD) Surabaya**, lengkap dengan data warehouse dan dashboard analytics. Proyek UAS Basis Data, Sains Data, Universitas Airlangga (Kelompok C).
-
 Alur besar:
 
 ```
@@ -10,9 +8,6 @@ Pedagang / Admin (web)  ->  Database OLTP `cfd`  ->  ETL Pentaho  ->  Data Wareh
 
 OLTP dan data warehouse berada di satu database MySQL bernama `cfd` (tabel DW berawalan `dim_` dan `fakta_`). CFD tidak memungut retribusi, jadi pendapatan sama dengan omzet dan laba = omzet - modal.
 
-## Teknologi
-
-Laravel 13 (PHP 8.x), MySQL, Blade, Bootstrap 5, Chart.js 4.4.4, Three.js r160, Pentaho Data Integration (ETL), skema OLAP Mondrian.
 
 ## Fitur
 
